@@ -36,8 +36,8 @@ Klasörü Masaüstüne çıkarın.
 
 CMD/Terminal üzerinden aşağıdaki komutları çalıştırın:
 
-cd mesajlasma
-node server.js
+1. komut : cd mesajlasma   
+2. komut : node server.js
 
 
 Sisteminiz localhost:3000 üzerinde çalışacaktır.
