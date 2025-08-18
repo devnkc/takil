@@ -6,17 +6,11 @@ Amacımız, günümüzdeki popüler platformların (Instagram, Twitter, Snapchat
 ✨ Özellikler
 
 📸 Gönderiler → Fotoğraf ve video paylaşma, yazılı gönderiler oluşturma
-
 🎥 Kısa içerikler → Reels/Shorts benzeri hızlı tüketilen eğlenceli içerikler
-
 💬 Anlık mesajlaşma → Gerçek zamanlı sohbet ve medya paylaşımı
-
 📢 Hikâyeler → 24 saat içinde kaybolan içerikler
-
 🎨 Kullanıcı dostu arayüz → Sade, modern ve mobil uyumlu tasarım
-
 🌙 Tema seçenekleri → Açık ve koyu tema desteği
-
 🔒 Güvenlik → Şifrelenmiş veriler ve gizlilik odaklı altyapı
 
 🎯 Neden Takıl?
@@ -30,12 +24,26 @@ Reklam yoğunluğu,
 Gizlilik endişeleri ile dikkat çekiyor.
 
 Takıl bu sorunları çözmeyi hedefler:
+✔️ Minimalist tasarım → sadece arkadaşlarınla ve topluluklarınla vakit geçir
+✔️ Reklamsız deneyim → odak tamamen senin ve paylaştıklarının üzerinde
+✔️ Kullanıcı kontrolü → verilerini yönet, hangi içerikleri görmek istediğini seç
 
-Minimalist tasarım → sadece arkadaşlarınla ve topluluklarınla vakit geçir
+🛠️ Kurulum
 
-Reklamsız deneyim → odak tamamen senin ve paylaştıklarının üzerinde
+mesajlasma.zip dosyasını indirin ve açın.
 
-Kullanıcı kontrolü → verilerini yönet, hangi içerikleri görmek istediğini seç
+Klasörü Masaüstüne çıkarın.
+
+CMD/Terminal üzerinden aşağıdaki komutları çalıştırın:
+
+cd mesajlasma
+node server.js
+
+
+Sisteminiz localhost:3000 üzerinde çalışacaktır.
+
+Not: Node.js ve PocketBase bilgisayarınızda kurulu olmalıdır.
+👉 Daha kolay kurulum için Linux tabanlı bir sistemde CasaOS üzerinden PocketBase kullanmanızı tavsiye ederiz.
 
 🛣️ Yol Haritası
 
@@ -58,5 +66,8 @@ Kullanıcı kontrolü → verilerini yönet, hangi içerikleri görmek istediği
 Takıl gelişmeye devam eden bir platformdur! 🎉
 Katkıda bulunmak istersen:
 
-Bir hata veya önerin varsa takilsuperapp@gmail.com'a gönderebilirsin. Şimdiden teşekkürler!
+Pull Request gönderebilirsin
 
+Issue açabilirsin
+
+Ya da doğrudan bize ulaşabilirsin → takilsuperapp@gmail.com
